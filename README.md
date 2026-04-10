@@ -34,9 +34,11 @@ and what can be done to improve conversion?
   poor conversion rate
 
 ## Project Structure
-Sales Funnel Analysis
 sales-funnel-analysis/
 ├── data/
 │   └── sales_funnel.csv
 ├── analysis.sql
 └── README.md
+
+## Dashboard
+[SalesFunnelAnalysis](https://public.tableau.com/app/profile/j.tejith/viz/SalesFunnelAnalysis-ECommerce/FunnelAnalysis)
